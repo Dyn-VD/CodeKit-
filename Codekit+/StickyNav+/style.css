@@ -1,0 +1,56 @@
+html{
+   scroll-behavior: smooth;
+ }
+ body{
+   margin: 0;
+   font-family: sans-serif;
+   line-height: 1.4;
+ }
+ .container{
+   width: 80%;
+   margin: 0 auto;
+ }
+ .section{
+   height: 600px;
+   margin: 50px 0;
+ }
+ .menu{
+   position: fixed;
+   left: 10px;
+   top: 10px;
+ }
+ .menu__el a{
+   color: #fff; /* Couleur par défaut sur ton fond noir */
+   text-decoration: none;
+   transition: color 0.3s ease, padding-left 0.3s ease;
+   display: inline-block;
+ } 
+ .menu__el a:target-current{
+   color:red;
+ }
+ .menu__el--active a{
+   color: red;
+   padding-left: 10px;
+ }
+
+ .menu__el {
+    position: relative;
+    margin-bottom: 15px;
+    list-style: none;
+}
+
+.menu__el::before {
+   content: "";
+   position: absolute;
+   left: -15px;
+   top: 50%;
+   transform: translateY(-50%);
+   width: 4px;
+   height: 0;
+   background-color: #0011ff;
+   transition: height 0.3s ease;
+}
+
+.menu__el--active::before {
+   height: 100%;
+}

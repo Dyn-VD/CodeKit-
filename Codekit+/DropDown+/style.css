@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #000;
+}
+
+ul {
+    list-style: none;
+    background: #fff;
+    display: flex;
+}
+
+.menu-item {
+    position: relative;
+}
+
+ul li a {
+    display: block;
+    padding: 20px 25px;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    min-width: 150px;
+    flex-direction: column;
+}
+
+.dropdown li {
+    display: block;
+    width: 100%;
+}
+
+ul li a:hover {
+    background: #c6c6f5;
+}
+
+.menu-item:hover .dropdown {
+    display: flex;
+}
